@@ -1,0 +1,165 @@
+{
+    "models": [
+        {
+            "name": "telco_model_20250421_165229.pkl",
+            "path": "models\\telco_model_20250421_165229.pkl",
+            "accuracy": 0.72,
+            "trained_at": "2025-04-21 16:52:29"
+        },
+        {
+            "name": "model_20250422_210304.pkl",
+            "path": "utils\\models\\model_20250422_210304.pkl",
+            "accuracy": 0.8075,
+            "trained_at": "2025-04-22 21:03:04"
+        },
+        {
+            "name": "model_20250422_211004.pkl",
+            "path": "utils\\models\\model_20250422_211004.pkl",
+            "accuracy": 0.8075,
+            "trained_at": "2025-04-22 21:10:04"
+        },
+        {
+            "name": "telco_model_20250422_211330.pkl",
+            "path": "utils\\models\\telco_model_20250422_211330.pkl",
+            "accuracy": 0.71625,
+            "trained_at": "2025-04-22 21:13:30"
+        },
+        {
+            "name": "telco_model_20250423_120900.pkl",
+            "path": "utils\\models\\telco_model_20250423_120900.pkl",
+            "accuracy": 0.76125,
+            "trained_at": "2025-04-23 12:09:00"
+        },
+        {
+            "name": "telco_gradientboosting_20261217_153729.pkl",
+            "algorithm": "GradientBoosting",
+            "path": "utils\\models\\telco_gradientboosting_20261217_153729.pkl",
+            "accuracy": 0.7673,
+            "precision": 0.5458,
+            "recall": 0.7095,
+            "f1_score": 0.617,
+            "roc_auc": 0.8284,
+            "smote_applied": true,
+            "comparison": {
+                "LogisticRegression": {
+                    "accuracy": 0.7648,
+                    "precision": 0.5434,
+                    "recall": 0.6857,
+                    "f1_score": 0.6063,
+                    "roc_auc": 0.8249,
+                    "confusion_matrix": [
+                        [
+                            464,
+                            121
+                        ],
+                        [
+                            66,
+                            144
+                        ]
+                    ]
+                },
+                "RandomForest": {
+                    "accuracy": 0.7673,
+                    "precision": 0.5483,
+                    "recall": 0.6762,
+                    "f1_score": 0.6055,
+                    "roc_auc": 0.8229,
+                    "confusion_matrix": [
+                        [
+                            468,
+                            117
+                        ],
+                        [
+                            68,
+                            142
+                        ]
+                    ]
+                },
+                "GradientBoosting": {
+                    "accuracy": 0.7673,
+                    "precision": 0.5458,
+                    "recall": 0.7095,
+                    "f1_score": 0.617,
+                    "roc_auc": 0.8284,
+                    "confusion_matrix": [
+                        [
+                            461,
+                            124
+                        ],
+                        [
+                            61,
+                            149
+                        ]
+                    ]
+                }
+            },
+            "trained_at": "2026-12-17 15:37:29"
+        },
+        {
+            "name": "telco_gradientboosting_20261218_151932.pkl",
+            "algorithm": "GradientBoosting",
+            "path": "utils\\models\\telco_gradientboosting_20261218_151932.pkl",
+            "accuracy": 0.7673,
+            "precision": 0.5458,
+            "recall": 0.7095,
+            "f1_score": 0.617,
+            "roc_auc": 0.8284,
+            "smote_applied": true,
+            "comparison": {
+                "LogisticRegression": {
+                    "accuracy": 0.7648,
+                    "precision": 0.5434,
+                    "recall": 0.6857,
+                    "f1_score": 0.6063,
+                    "roc_auc": 0.8249,
+                    "confusion_matrix": [
+                        [
+                            464,
+                            121
+                        ],
+                        [
+                            66,
+                            144
+                        ]
+                    ]
+                },
+                "RandomForest": {
+                    "accuracy": 0.7673,
+                    "precision": 0.5483,
+                    "recall": 0.6762,
+                    "f1_score": 0.6055,
+                    "roc_auc": 0.8229,
+                    "confusion_matrix": [
+                        [
+                            468,
+                            117
+                        ],
+                        [
+                            68,
+                            142
+                        ]
+                    ]
+                },
+                "GradientBoosting": {
+                    "accuracy": 0.7673,
+                    "precision": 0.5458,
+                    "recall": 0.7095,
+                    "f1_score": 0.617,
+                    "roc_auc": 0.8284,
+                    "confusion_matrix": [
+                        [
+                            461,
+                            124
+                        ],
+                        [
+                            61,
+                            149
+                        ]
+                    ]
+                }
+            },
+            "trained_at": "2026-12-18 15:19:32"
+        }
+    ],
+    "active_model": "telco_gradientboosting_20261218_151932.pkl"
+}

@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.git/
+.gradio/
+_archive/
+*.db

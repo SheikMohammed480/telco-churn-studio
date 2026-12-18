@@ -1,0 +1,17 @@
+# environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+.gradio/
+
+# local data and scratch
+*.db
+_archive/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
