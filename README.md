@@ -4,6 +4,9 @@ End-to-end telecom customer churn prediction: data cleaning, feature engineering
 
 Given a customer's profile, it predicts whether they will leave, with a churn probability and a Low / Medium / High risk tier.
 
+**Live demo:** https://sheik11111-telco-churn-studio.hf.space
+*(Free hosting: the first load may take a moment, and predictions made on the site are cleared when it restarts.)*
+
 ## Features
 - **Training pipeline:** clean → engineer features → stratified split → SMOTE (training data only) → train and compare 3 models → pick the best by ROC-AUC.
 - **Model registry:** every trained model is saved with its metrics; switch the active model without restarting.
