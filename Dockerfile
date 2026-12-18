@@ -10,7 +10,11 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY . .
+# Hugging Face Spaces runs containers as a non-root user (uid 1000); the app writes
+# its SQLite database and model registry, so that user must own the app folder.
+RUN useradd -m -u 1000 user && chown user /app
+COPY --chown=user . .
+USER user
 
 # Many hosts (Hugging Face Spaces, Render, Fly.io) expect the app on one port.
 EXPOSE 7860
